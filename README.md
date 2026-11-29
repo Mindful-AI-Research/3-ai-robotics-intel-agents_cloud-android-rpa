@@ -180,9 +180,12 @@ $$
 <!-- ========= END SPONSOR BADGE ========= -->
 
 <!-- ========= demo: building androids on MoreLogin  + Art========= -->  
-https://github.com/user-attachments/assets/ff08f290-d038-4753-870e-acbfe16bc763
+https://github.com/user-attachments/assets/9585f4d3-34a1-478e-9620-3eb2af542c48
 
 <!--
+
+https://github.com/user-attachments/assets/ff08f290-d038-4753-870e-acbfe16bc763
+
 https://github.com/user-attachments/assets/0998684e-dcb7-404b-a025-7a8d76a222cd
 
 https://github.com/user-attachments/assets/c4c0e768-263c-419b-87c7-8774e5aecb13
