@@ -2,11 +2,18 @@
 \[[🇧🇷 Português](README.pt_BR.md)\] \[**[🇺🇸 English](README.md)**\]
 
 
-<br><br>
+<br><br><br><br>
+
+
+<p align="center">
+ <img width="380" height="380" alt="0d82aa19-5d62-4801-abef-f6397d52e7d4" src="https://github.com/user-attachments/assets/7cac4bf0-81aa-4d98-8981-57118a2e13ab" />
 
 
 
 <br><br>
+
+<br><br>
+
 
 <p align="center">
 
