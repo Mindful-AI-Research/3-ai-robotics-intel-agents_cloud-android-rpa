@@ -9,7 +9,7 @@
 
 <p align="center">
 
- <img width="480" height="480" alt="5fb36ee1-131d-490b-8e59-ed546bcc68fa" src="https://github.com/user-attachments/assets/207f6318-7463-4420-8af0-d6dcc45c0b0b" />
+ <img width="380" height="380" alt="5fb36ee1-131d-490b-8e59-ed546bcc68fa" src="https://github.com/user-attachments/assets/207f6318-7463-4420-8af0-d6dcc45c0b0b" />
  <!--
  <img width="380" height="380" alt="0d82aa19-5d62-4801-abef-f6397d52e7d4" src="https://github.com/user-attachments/assets/7cac4bf0-81aa-4d98-8981-57118a2e13ab" />
 -->
