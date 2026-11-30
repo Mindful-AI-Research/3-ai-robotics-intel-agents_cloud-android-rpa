@@ -2,7 +2,9 @@
 \[[🇧🇷 Português](README.pt_BR.md)\] \[**[🇺🇸 English](README.md)**\]
 
 
-<br><br><br><br>
+<br><br>
+
+<br><br>
 
 
 <p align="center">
@@ -13,7 +15,9 @@
 -->
 
 
-<br><br><br><br>
+<br><br>
+
+<br><br>
 
 
 <p align="center">
