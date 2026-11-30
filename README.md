@@ -13,10 +13,7 @@
 -->
 
 
-
-<br><br>
-
-<br><br>
+<br><br><br><br>
 
 
 <p align="center">
@@ -152,7 +149,8 @@ $$
 
 <br><br>
 
-#
+<p align="center"> <img width="880" height="6" alt="divider-red" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
+
 
 <br><br>
 
@@ -172,7 +170,8 @@ $$
 
 <br>
 
-#
+<p align="center"> <img width="880" height="6" alt="divider-red" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
+
 
 <br><br>
 <!-- ========= END TEASER ========= -->
@@ -317,7 +316,14 @@ flowchart LR
     linkStyle default stroke:red;
 ```
 
+
 <br><br>
+
+<p align="center"> <img width="880" height="6" alt="divider-red" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
+
+
+<br><br>
+
 
 ## 2. [Research Problem & Conceptual Framework]()
 
@@ -457,7 +463,14 @@ flowchart TD
     linkStyle default stroke:red;
 ```
 
+
 <br><br>
+
+<p align="center"> <img width="880" height="6" alt="divider-red" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
+
+
+<br><br>
+
 
 ## 6. [Audiovisual Evidence & Demonstrations]()
 
@@ -488,6 +501,11 @@ flowchart TD
 ```
 
 <br><br>
+
+<p align="center"> <img width="880" height="6" alt="divider-red" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
+
+<br><br>
+
 
 ### ***Physical Phone Farm Comparative Taxonomy***
 
@@ -530,7 +548,7 @@ flowchart TD
 > Candidate-comparison worksheet, not an executed benchmark. Architecture, capabilities, synchronization behavior, prices, allowances, and availability require dated provider documentation before use.
 
 
-<br><br>[
+<br><br>
 
 | Evaluation Dimension | MoreLogin Cloud Phone | PhoneGrid | DuoPlus Cloud Phone | iOS Farm (Handler / Open-Source) |
 |---|---|---|---|---|
@@ -543,6 +561,15 @@ flowchart TD
 
 <br><br>
 
+<p align="center"> <img width="880" height="6" alt="divider-red" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
+
+<br><br>
+
+
+
+
+
+
 
 
 
@@ -569,15 +596,11 @@ flowchart TD
 
 <br><br>
 <br><br>
-
 <br><br>
 <br><br>
-
 <br><br>
 <br><br>
-
 <br><br>
 <br><br>
-
 <br><br>
 <br><br>
