@@ -190,31 +190,7 @@ $$
       height="36"
     >
 
-<br><br>
-<!-- ========= END SPONSOR BADGE ========= -->
 
-<!-- ========= demo: building androids on MoreLogin  + Art========= -->  
-https://github.com/user-attachments/assets/9585f4d3-34a1-478e-9620-3eb2af542c48
-
-<!--
-
-https://github.com/user-attachments/assets/ff08f290-d038-4753-870e-acbfe16bc763
-
-https://github.com/user-attachments/assets/0998684e-dcb7-404b-a025-7a8d76a222cd
-
-https://github.com/user-attachments/assets/c4c0e768-263c-419b-87c7-8774e5aecb13
-
-https://github.com/user-attachments/assets/43dd8864-8ec8-4805-9da5-8b74248815f1
-======= Art 01 =======
-https://github.com/user-attachments/assets/9cfdad82-08a5-4ae4-aa8c-ec0d23bfe3d4
-
-https://github.com/user-attachments/assets/a1285801-4bc6-49f5-8814-2f7de04d148e
-
-=======PUC BANNER =======
-<p align="center">
-   <img src="https://github.com/user-attachments/assets/791a69e2-d09a-429f-9257-f6667fff5c04 ">
- </p>
- -->
 
 <br><br>
 <!-- =========  END PUC HEADER GIF ========= -->
@@ -231,7 +207,10 @@ https://github.com/user-attachments/assets/a1285801-4bc6-49f5-8814-2f7de04d148e
 
 <br><br>
 
-#
+<p align="center"> <img width="880" height="6" alt="divider-red" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
+
+
+<br><br
 
 <br><br>
 <!-- ======================================= SZEnd Institutional INFO ===========================================  -->
@@ -246,7 +225,12 @@ https://github.com/user-attachments/assets/a1285801-4bc6-49f5-8814-2f7de04d148e
 
 <br><br>
 
-#
+<br><br>
+
+<p align="center"> <img width="880" height="6" alt="divider-red" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
+
+
+
 
 <br><br>
 <!-- ========= END!WARNING ========= -->
