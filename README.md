@@ -2,9 +2,7 @@
 \[[🇧🇷 Português](README.pt_BR.md)\] \[**[🇺🇸 English](README.md)**\]
 
 
-<br><br>
-
-<br><br>
+<br><br><br><br><br>
 
 
 <p align="center">
@@ -15,9 +13,7 @@
 -->
 
 
-<br><br>
-
-<br><br>
+<br><br><br>
 
 
 <p align="center">
@@ -151,12 +147,12 @@ $$
 
 
 
-<br><br>
+<br><br><br>
 
 <p align="center"> <img width="880" height="6" alt="divider-red" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
 
 
-<br><br>
+<br><br><br>
 
 
 <!-- ========= START TEASER ========= -->
@@ -168,16 +164,16 @@ $$
 
 ###### <p align="center">    ❤️‍🔥 ***May The Force Be With Us !*** 
 
-
+<br><br>
 
 ### <p align="center">⚡️</p>
 
-<br>
+<br><br><br>
 
 <p align="center"> <img width="880" height="6" alt="divider-red" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
 
 
-<br><br>
+<br><br><br>
 <!-- ========= END TEASER ========= -->
 
 
@@ -191,8 +187,13 @@ $$
     >
 
 
+<br><br><br>
+
+https://github.com/user-attachments/assets/9585f4d3-34a1-478e-9620-3eb2af542c48
 
 <br><br>
+
+
 <!-- =========  END PUC HEADER GIF ========= -->
 
 <!-- ======================================= Start Institucional INFOR =========================================== -->
@@ -210,9 +211,7 @@ $$
 <p align="center"> <img width="880" height="6" alt="divider-red" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
 
 
-<br><br
-
-<br><br>
+<br><br><br>
 <!-- ======================================= SZEnd Institutional INFO ===========================================  -->
 
 <!-- ========= START!WARNING ========= -->
@@ -223,14 +222,9 @@ $$
 > All sensitive content remains protected in private repositories when required.
 >
 
-<br><br>
-
-<br><br>
+<br><br><br><br>
 
 <p align="center"> <img width="880" height="6" alt="divider-red" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
-
-
-
 
 <br><br>
 <!-- ========= END!WARNING ========= -->
