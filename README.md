@@ -249,8 +249,17 @@ https://github.com/user-attachments/assets/9585f4d3-34a1-478e-9620-3eb2af542c48
 >
 > A deep learning system for handwritten character recognition using PyTorch and Streamlit.
 
+
 <br><br>
+
+<p align="center"> <img width="880" height="6" alt="divider-red" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
+
+<br><br>
+
 <!-- ========= END MAIN REPO / Projects REFERENCES ========= -->
+
+
+
 
 
 ## 📌 Table of Contents
@@ -271,6 +280,12 @@ https://github.com/user-attachments/assets/9585f4d3-34a1-478e-9620-3eb2af542c48
 - [11. Evaluation Criteria & Future Milestones](#11-evaluation-criteria--future-milestones)
 - [12. References & Academic Citations](#12-references--academic-citations)
 
+
+
+<br><br>
+
+<p align="center"> <img width="880" height="6" alt="divider-red" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
+
 <br><br>
 
 ## 1. [Executive Overview]()
@@ -280,7 +295,6 @@ Robotic Process Automation (RPA) in mobile environments historically required ph
 This research establishes a rigorous methodology for planning, configuring, and benchmarking RPA workflows deployed directly on **Cloud-Hosted Android Virtual Devices (Cloud Phones)**. Treating platforms such as MoreLogin, PhoneGrid, and DuoPlus as third-party candidates subject to documentary, technical, and budgetary verification, the project decouples mobile automation from local hardware constraints.
 
 <br><br>
-
 
 ```mermaid
 flowchart LR
@@ -302,7 +316,6 @@ flowchart LR
 <br><br>
 
 <p align="center"> <img width="880" height="6" alt="divider-red" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
-
 
 <br><br>
 
