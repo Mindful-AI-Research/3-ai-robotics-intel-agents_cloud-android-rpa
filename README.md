@@ -173,7 +173,7 @@ $$
 <p align="center"> <img width="880" height="6" alt="divider-red" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
 
 
-<br><br><br>
+<br><br>
 <!-- ========= END TEASER ========= -->
 
 
