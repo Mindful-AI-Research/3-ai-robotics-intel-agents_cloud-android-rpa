@@ -330,7 +330,13 @@ When mobile automation migrates to virtualized cloud instances, three core engin
 
 3. **Operational Economics:** Physical hardware requires high initial Capital Expenditure (CapEx) with low marginal execution cost. Cloud phones invert this model into Operational Expenditure (OpEx), billing per device-hour or execution-minute. Scaling requires rigorous cost modeling prior to multi-instance expansion.
 
+
 <br><br>
+
+<p align="center"> <img width="880" height="6" alt="divider-red" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
+
+<br><br>
+
 
 ## 3. [Methodological Pipeline]()
 
@@ -363,6 +369,10 @@ flowchart TD
 
 6. **Stage 6 · Multi-Device Verification:** Controlled deployment across secondary instances to assess concurrency overhead and synchronization divergence.
 
+
+<br><br>
+
+<p align="center"> <img width="880" height="6" alt="divider-red" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
 
 <br><br>
 
@@ -422,11 +432,14 @@ C_{\mathrm{cloud}}(T) = N \cdot \left(R_{\mathrm{device,base}} + \int_{0}^{T} r_
 }
 ```
 
-
 <br><br><br>
 
 Where ${\color{#D12B2B} N}$ is the number of active virtual instances, ${\color{#D12B2B} r_{\mathrm{minute}}}$ is the variable per-minute execution tariff, and ${\color{#D12B2B} R_{\mathrm{device,base}}}$ represents the fixed monthly profile reservation fee.
 
+
+<br><br>
+
+<p align="center"> <img width="880" height="6" alt="divider-red" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
 
 <br><br>
 
@@ -463,6 +476,10 @@ flowchart TD
 
 <p align="center"> <img width="880" height="6" alt="divider-red" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
 
+
+<br><br>
+
+<p align="center"> <img width="880" height="6" alt="divider-red" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
 
 <br><br>
 
@@ -535,13 +552,15 @@ flowchart TD
 
 <br><br>
 
-# 7. [Cloud Phone Multi-Platform Benchmark Matrix]()
-
+<p align="center"> <img width="880" height="6" alt="divider-red" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
 
 <br><br>
 
-> Candidate-comparison worksheet, not an executed benchmark. Architecture, capabilities, synchronization behavior, prices, allowances, and availability require dated provider documentation before use.
+# 7. [Cloud Phone Multi-Platform Benchmark Matrix]()
 
+<br>
+
+> Candidate-comparison worksheet, not an executed benchmark. Architecture, capabilities, synchronization behavior, prices, allowances, and availability require dated provider documentation before use.
 
 <br><br>
 
