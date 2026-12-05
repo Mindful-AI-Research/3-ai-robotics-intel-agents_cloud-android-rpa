@@ -306,6 +306,15 @@ li>*,.fc>*,.vids.cards figure>*{position:relative;z-index:1}
 
 @media(prefers-reduced-motion:reduce){li,.fc,.vids.cards figure,.exw,.sbtn.on,.sbtn .rg img{animation:none!important}li::before,.fc::before,.vids.cards figure::before{animation:none;display:none}}
 @media print{li::before,.fc::before,.vids.cards figure::before{display:none}li,.fc,.vids.cards figure,.exw{animation:none!important;translate:none}}
+
+/* ===== hover vermelho: mãozinha + linha fina sob a área clicável ===== */
+#hline{position:fixed;left:0;top:0;height:2px;width:0;border-radius:2px;background:#E5304B;box-shadow:0 0 8px rgba(229,48,75,.75);pointer-events:none;opacity:0;z-index:2147483647;transition:transform .22s cubic-bezier(.2,.7,.2,1),width .22s cubic-bezier(.2,.7,.2,1),opacity .15s}
+#hline.nt{transition:none}
+#hline.on{opacity:1}
+html.hov,html.hov *{cursor:url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%2232%22%20height=%2232%22%20viewBox=%220%200%2032%2032%22%3E%3Cpath%20d=%22M12%204.2a2.3%202.3%200%200%201%204.6%200V13l.9-.2a2.2%202.2%200%200%201%202.6%201.4l.1.3%201-.2a2.2%202.2%200%200%201%202.5%201.6l.1.4.9-.2a2.2%202.2%200%200%201%202.6%202.1v5.2c0%203.6-2.9%206.5-6.5%206.5h-3.9a6.5%206.5%200%200%201-5-2.4L6.4%2021.6a2.1%202.1%200%200%201%203.2-2.7l2.4%202.4z%22%20fill=%22%23E5304B%22%20stroke=%22%23fff%22%20stroke-width=%221.5%22%20stroke-linejoin=%22round%22/%3E%3Cpath%20d=%22M17%2013.2v4.6M21.4%2014.8v3.8M25.2%2016.6v2.8%22%20stroke=%22%237a0f20%22%20stroke-width=%221.2%22%20stroke-linecap=%22round%22/%3E%3C/svg%3E") 15 3,pointer!important}
+@media (pointer:coarse),(prefers-reduced-motion:reduce){#hline{transition:none}}
+@media (pointer:coarse){#hline{display:none}}
+@media print{#hline{display:none}}
 </style>
 </head>
 <body>
@@ -696,6 +705,47 @@ function App(){
   md=="d"&&h(DLM,{u,ps,runP,runM,runF,close:()=>setMd(0)}),
   !!hp&&h("div",{className:"modal",onClick:()=>setHp(0)},h("div",null,h("h2",null,u.keys),u.help.map(t=>h("p",{key:t},t)),h("button",{onClick:()=>setHp(0)},u.close))))}
 ReactDOM.createRoot(document.getElementById("root")).render(h(App));
+</script>
+<script>
+(function(){
+  var SEL='a[href],button:not(:disabled),[role=button],[role=tab],summary,label[for],select,input[type=checkbox],input[type=radio]';
+  var line=document.createElement('div');line.id='hline';line.setAttribute('aria-hidden','true');document.body.appendChild(line);
+  var cur=null,t=0,root=document.documentElement;
+  function clickable(n){
+    while(n&&n!==document.body&&n.nodeType===1){
+      if(n.id==='hline')return null;
+      if(n.matches(SEL))return n;
+      var c='';try{c=getComputedStyle(n).cursor}catch(e){}
+      if(c==='pointer')return n;
+      n=n.parentElement;
+    }
+    return null;
+  }
+  function place(){
+    if(!cur)return;
+    var r=cur.getBoundingClientRect();
+    if(r.width<4||r.height<4){hide();return}
+    var w=Math.max(16,Math.min(96,r.width*.5));
+    var y=r.bottom+3; if(y>innerHeight-4)y=r.bottom-5;
+    var x=r.left+(r.width-w)/2;
+    if(!line.classList.contains('on')){line.classList.add('nt');line.style.width='0px';line.style.transform='translate('+x+'px,'+y+'px)';void line.offsetWidth;line.classList.remove('nt')}
+    line.style.width=w+'px';line.style.transform='translate('+x+'px,'+y+'px)';line.classList.add('on');
+  }
+  function show(el){cur=el;root.classList.add('hov');place();clearTimeout(t);t=setTimeout(place,280)}
+  function hide(){cur=null;clearTimeout(t);line.classList.remove('on');line.style.width='0px';root.classList.remove('hov')}
+  document.addEventListener('pointerover',function(e){
+    if(e.pointerType&&e.pointerType!=='mouse')return;
+    var el=clickable(e.target);
+    if(el)show(el); else if(cur)hide();
+  },true);
+  document.addEventListener('pointerleave',hide,true);
+  document.addEventListener('mouseleave',hide);
+  document.addEventListener('focusin',function(e){var el=e.target;if(el&&el.matches&&el.matches(':focus-visible')&&el.matches(SEL))show(el)});
+  document.addEventListener('focusout',hide);
+  addEventListener('scroll',function(){if(cur)place()},true);
+  addEventListener('resize',function(){if(cur)place()});
+  document.addEventListener('click',function(){if(cur){clearTimeout(t);t=setTimeout(function(){if(cur&&!document.contains(cur))hide();else place()},300)}},true);
+})();
 </script>
 </body>
 </html>
