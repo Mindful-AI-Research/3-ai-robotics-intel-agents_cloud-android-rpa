@@ -325,8 +325,6 @@ html.hov,html.hov *{cursor:url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.
 #or-b{stroke:#E5304B;stroke-width:2;stroke-linecap:round;filter:drop-shadow(0 0 4px rgba(229,48,75,.7))}
 #or-h{fill:#FF4D57;filter:drop-shadow(0 0 5px rgba(255,77,87,.95))}
 #ouro.bite #or-b{stroke-width:3.4;stroke:#FF4D57;filter:drop-shadow(0 0 10px rgba(255,77,87,1))}
-#ouro.calm #or-b{stroke-width:1.6;opacity:.85;filter:none}
-#ouro.calm #or-h{display:none}
 .tdot,.trip,.tlab,.tmira{position:fixed;left:0;top:0;pointer-events:none;z-index:2147483646}
 .tdot{width:38px;height:38px;margin:-19px 0 0 -19px;border-radius:50%;background:rgba(229,48,75,.26);border:2px solid rgba(255,77,87,.85);box-shadow:0 0 14px rgba(229,48,75,.45);transform:scale(.55);opacity:0;transition:transform .14s ease-out,opacity .14s}
 .tdot.on{transform:scale(1);opacity:1}
@@ -341,7 +339,7 @@ html.hov,html.hov *{cursor:url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.
 @keyframes tfade{0%{opacity:0;transform:translateY(3px)}12%{opacity:1;transform:none}70%{opacity:1}100%{opacity:0}}
 [data-theme=light] .tlab{background:rgba(255,255,255,.94);color:#7a1020;border-color:rgba(200,32,59,.55)}
 @media (pointer:coarse),print{#ouro,.tdot,.trip,.tlab,.tmira{display:none!important}}
-@media (prefers-reduced-motion:reduce){.tdot,.trip,.tlab,.tmira{display:none!important}}
+@media (prefers-reduced-motion:reduce){.trip{display:none!important}.tdot,.tdot.on,.tdot.off{transition:none;transform:none}.tdot.off{opacity:0}.tmira,.tlab{animation:tfs 1.2s linear forwards}@keyframes tfs{0%{opacity:0}10%{opacity:1}75%{opacity:1}100%{opacity:0}}}
 </style>
 </head>
 <body>
@@ -781,7 +779,6 @@ ReactDOM.createRoot(document.getElementById("root")).render(h(App));
   document.body.appendChild(svg);
   var T=svg.querySelector('#or-t'),B=svg.querySelector('#or-b'),H=svg.querySelector('#or-h');
   var cur=null,len=0,goal=72,t0=0,run=false,L=0,biteT=0,offT=0,lastKey='';
-  if(calm)svg.classList.add('calm');
   function geom(){
     var r=cur.getBoundingClientRect(),p=4,w=r.width+p*2,h=r.height+p*2;
     var rad=parseFloat(getComputedStyle(cur).borderTopLeftRadius)||8;
@@ -791,6 +788,11 @@ ReactDOM.createRoot(document.getElementById("root")).render(h(App));
       [T,B].forEach(function(e){e.setAttribute('x',r.left-p);e.setAttribute('y',r.top-p);e.setAttribute('width',w);e.setAttribute('height',h);e.setAttribute('rx',rad);e.setAttribute('ry',rad)});
       L=B.getTotalLength();
     }
+  }
+  function drawStatic(){
+    geom();var a=(len/100)*L;
+    B.style.strokeDasharray=a+' '+Math.max(0.001,L-a+0.5);B.style.strokeDashoffset=0;
+    var pt=B.getPointAtLength(a%L);H.setAttribute('cx',pt.x);H.setAttribute('cy',pt.y);H.style.opacity=1;
   }
   function frame(now){
     if(!cur||!document.contains(cur)){off();return}
@@ -806,24 +808,25 @@ ReactDOM.createRoot(document.getElementById("root")).render(h(App));
   }
   function on(el){
     clearTimeout(offT);cur=el;lastKey='';geom();
-    if(calm){B.style.strokeDasharray='none';T.style.display='none';svg.classList.add('on');
-      setTimeout(function(){if(cur===el){lastKey='';geom()}},290);return}
+    if(calm){len=72;goal=72;drawStatic();svg.classList.add('on');
+      setTimeout(function(){if(cur===el){lastKey='';drawStatic()}},290);return}
     len=0;goal=72;t0=performance.now();svg.classList.add('on');
     if(!run){run=true;requestAnimationFrame(function(n){run=false;frame(n)})}
   }
   function off(){cur=null;svg.classList.remove('on','bite');clearTimeout(biteT);offT=setTimeout(function(){len=0},220)}
   function bite(){
-    if(!cur||calm)return;
+    if(!cur)return;
+    if(calm){len=100;drawStatic();svg.classList.add('bite');clearTimeout(biteT);
+      biteT=setTimeout(function(){svg.classList.remove('bite');len=72;if(cur)drawStatic()},420);return}
     goal=100;clearTimeout(biteT);
     biteT=setTimeout(function(){svg.classList.add('bite');biteT=setTimeout(function(){svg.classList.remove('bite');goal=72},360)},180);
   }
   document.addEventListener('hl:show',function(e){on(e.detail)});
   document.addEventListener('hl:hide',off);
   document.addEventListener('click',bite,true);
-  addEventListener('scroll',function(){if(cur&&calm){lastKey='';geom()}},true);
+  addEventListener('scroll',function(){if(cur&&calm){lastKey='';drawStatic()}},true);
 
   /* ---- toque de Android: círculo ao pressionar, onda ao soltar, mira + coordenadas (só visual; nada é coletado) ---- */
-  if(calm)return;
   var down=null,dot=null;
   function mk(c,x,y){var d=document.createElement('div');d.className=c;d.style.left=x+'px';d.style.top=y+'px';document.body.appendChild(d);return d}
   document.addEventListener('pointerdown',function(e){
@@ -837,7 +840,7 @@ ReactDOM.createRoot(document.getElementById("root")).render(h(App));
     var moved=Math.hypot(e.clientX-down.x,e.clientY-down.y)>12,x=e.clientX,y=e.clientY;
     if(dot){var d=dot;dot=null;d.classList.remove('on');d.classList.add('off');setTimeout(function(){d.remove()},380)}
     down=null; if(moved)return;
-    var r=mk('trip',x,y);setTimeout(function(){r.remove()},650);
+    if(!calm){var r=mk('trip',x,y);setTimeout(function(){r.remove()},650)}
     var m=mk('tmira',x,y);setTimeout(function(){m.remove()},1250);
     var l=mk('tlab',0,0);l.textContent='tap · x:'+Math.round(x)+' y:'+Math.round(y);
     var w=l.offsetWidth,lx=x+22,ly=y+18;
