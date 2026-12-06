@@ -6,7 +6,7 @@ seaborn>=0.13.2
 
 # API & Environment
 requests>=2.31.0
-python-dotenv>=1.0.0
+python-dotenv>=1.2.4
 
 # Image & Media Utilities
 Pillow>=13.0.0
