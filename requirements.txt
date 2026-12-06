@@ -12,4 +12,4 @@ python-dotenv>=1.0.0
 Pillow>=10.0.0
 
 # Automation & Web Scraping (Optional/Utilities)
-beautifulsoup4>=4.12.0
+beautifulsoup4>=4.15.0
