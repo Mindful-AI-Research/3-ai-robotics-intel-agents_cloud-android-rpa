@@ -9,7 +9,7 @@ requests>=2.31.0
 python-dotenv>=1.0.0
 
 # Image & Media Utilities
-Pillow>=10.0.0
+Pillow>=13.0.0
 
 # Automation & Web Scraping (Optional/Utilities)
 beautifulsoup4>=4.12.0
