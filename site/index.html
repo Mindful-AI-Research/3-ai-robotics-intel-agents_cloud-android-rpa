@@ -316,6 +316,10 @@ html.hov,html.hov *{cursor:url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.
 @media (pointer:coarse){#hline{display:none}}
 @media print{#hline{display:none}}
 
+
+/* ===== botões voltar/avançar redondos (a cobra acompanha o círculo) ===== */
+.bar .rb{width:var(--rbs,40px);height:var(--rbs,40px);min-width:0;padding:0;border-radius:50%;display:inline-grid;place-items:center;font-size:15px;line-height:1}
+html.hov .bar button:focus-visible{outline-color:transparent}
 /* ===== cobra (ouroboros) em volta do botão + toque de Android ===== */
 #hline{display:none!important}
 #ouro{position:fixed;left:0;top:0;width:100vw;height:100vh;pointer-events:none;z-index:2147483645;overflow:visible;opacity:0;transition:opacity .22s}
@@ -720,7 +724,7 @@ function App(){
    h("button",{onClick:()=>setI(0)},u.home),
       h("span",{className:"t","aria-live":"polite"},(i+1)+" / "+S.length),h("input",{type:"range",className:"jump",min:0,max:S.length-1,value:i,onChange:e=>setI(+e.target.value),"aria-label":"Slide"}),h("span",{className:"sp"}),SND,h("span",{className:"brk","aria-hidden":true}),
    lb("pt","Português"),lb("en","English"),
-   h("button",{onClick:()=>setNt(!nt),"aria-pressed":!!nt},u.fala),h("button",{onClick:()=>go(-1),disabled:i==0,"aria-label":u.prev},"←"),h("button",{onClick:()=>go(1),disabled:i==S.length-1,"aria-label":u.next},"→"),
+   h("button",{onClick:()=>setNt(!nt),"aria-pressed":!!nt},u.fala),h("button",{className:"rb",onClick:()=>go(-1),disabled:i==0,"aria-label":u.prev},"←"),h("button",{className:"rb",onClick:()=>go(1),disabled:i==S.length-1,"aria-label":u.next},"→"),
    h("button",{onClick:()=>setMd("f")},u.faqb),
    
    h("button",{onClick:()=>{setPs("");setMd("d")},"data-a":"open-dl"},u.ppt),
