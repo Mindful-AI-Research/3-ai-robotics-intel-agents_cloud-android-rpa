@@ -1,5 +1,10 @@
 
 
+<!--START  🇧🇷Portuguese LANGUAGE BUTTON  -->
+\[**[🇧🇷 Português](README.pt_BR.md)**\] \[[🇬🇧 English](README.md)\]
+<!--END 🇧🇷 Portuguese LANGUAGE BUTTON  -->
+
+<br><br>
 
 
 
@@ -19,18 +24,17 @@
 <br><br><br>
 
 
-
 <p align="center">
 
 $$
 \Huge{
-\color{#8B0000}{\textbf{The}}
+\color{#8B0000}{\textbf{O}}
 \space
-\color{#A10D0D}{\textbf{Hidden}}
+\color{#A10D0D}{\textbf{Jogo}}
 \space
-\color{#B91C1C}{\textbf{Game}}
+\color{#B91C1C}{\textbf{Oculto}}
 \space
-\color{#D12B2B}{\textbf{of}}
+\color{#D12B2B}{\textbf{do}}
 \space
 \color{#E04444}{\textbf{Growth}}
 \space
@@ -44,7 +48,7 @@ $$
 \space
 \color{#A10D0D}{\textbf{Farms}}
 \space
-\color{#B91C1C}{\textbf{and}}
+\color{#B91C1C}{\textbf{e}}
 \space
 \color{#D12B2B}{\textbf{RPA}}
 }
@@ -52,190 +56,50 @@ $$
 
 $$
 \Large{
-\color{#8B0000}{\textbf{Robotic}}
+\color{#8B0000}{\textbf{Automação}}
 \space
-\color{#A10D0D}{\textbf{Process}}
+\color{#A10D0D}{\textbf{Robótica}}
 \space
-\color{#B91C1C}{\textbf{Automation}}
+\color{#B91C1C}{\textbf{de}}
 \space
-\color{#D12B2B}{\textbf{on}}
+\color{#D12B2B}{\textbf{Processos}}
 \space
-\color{#E04444}{\textbf{Cloud-Hosted}}
+\color{#E04444}{\textbf{em}}
 \space
-\color{#E85B5B}{\textbf{Android}}
-\space
-\color{#F07878}{\textbf{Devices}}
-}
-$$
-
-$$
-\Large{
-\color{#777777}{\textbf{Strategic}}
-\space
-\color{#868686}{\textbf{and Financial}}
-\space
-\color{#969696}{\textbf{Analysis}}
-\space
-\color{#A5A5A5}{\textbf{of Virtual}}
-\space
-\color{#B4B4B4}{\textbf{Environment}}
-\space
-\color{#A87878}{\textbf{Isolation in}}
-\space
-\color{#B87474}{\textbf{Digital Marketing}}
-\space
-\color{#C87878}{\textbf{and Growth}}
-}
-$$
-
-</p>
-
-
-<p align="center">
-
-$$
-\Huge{
-\color{#8B0000}{\textbf{The}}
-\space
-\color{#A10D0D}{\textbf{Hidden}}
-\space
-\color{#B91C1C}{\textbf{Game}}
-\space
-\color{#D12B2B}{\textbf{of}}
-\space
-\color{#E04444}{\textbf{Growth}}
-\space
-\color{#F07878}{\textbf{Marketing:}}
-}
-$$
-
-$$
-\Large{
-\color{#8B0000}{\textbf{Phone}}
-\space
-\color{#A10D0D}{\textbf{Farms}}
-\space
-\color{#B91C1C}{\textbf{and}}
-\space
-\color{#D12B2B}{\textbf{RPA}}
-}
-$$
-
-$$
-\Large{
-\color{#8B0000}{\textbf{Robotic}}
-\space
-\color{#A10D0D}{\textbf{Process}}
-\space
-\color{#B91C1C}{\textbf{Automation}}
-\space
-\color{#D12B2B}{\textbf{on}}
-\space
-\color{#E04444}{\textbf{Cloud-Hosted}}
-\space
-\color{#E85B5B}{\textbf{Android}}
-\space
-\color{#F07878}{\textbf{Devices}}
-}
-$$
-
-$$
-\Large{
-\color{#777777}{\textbf{Strategic}}
-\space
-\color{#868686}{\textbf{and Financial}}
-\space
-\color{#969696}{\textbf{Analysis}}
-\space
-\color{#A5A5A5}{\textbf{of Virtual}}
-\space
-\color{#B4B4B4}{\textbf{Environment}}
-\space
-\color{#A87878}{\textbf{Isolation in}}
-\space
-\color{#B87474}{\textbf{Digital Marketing}}
-\space
-\color{#C87878}{\textbf{and Growth}}
-}
-$$
-
-</p>
-
-<!--START  🇧🇷Portuguese LANGUAGE BUTTON  -->
-\[**[🇧🇷 Português](README.pt_BR.md)**\] \[[🇬🇧 English](README.md)\]
-<!--END 🇧🇷 Portuguese LANGUAGE BUTTON  -->
-
-<br><br>
-
-
-
-
-
-<!--
-
-# <p align="center">
-
-$$
-\Huge{
-\color{#8B0000}{\textbf{O Jogo}}
-\space
-\color{#A10D0D}{\textbf{Oculto}}
-\space
-\color{#B91C1C}{\textbf{do}}
-\space
-\color{#D12B2B}{\textbf{Marketing}}
-\space
-\color{#E04444}{\textbf{Digital:}}
-}
-$$
-
-$$
-\Huge{
-\color{#8B0000}{\textbf{Robotic}}
-\space
-\color{#A10D0D}{\textbf{Process}}
-\space
-\color{#B91C1C}{\textbf{Automation}}
-\space
-\color{#D12B2B}{\textbf{(RPA)}}
-\space
-\color{#E04444}{\textbf{on}}
-\space
-\color{#E85B5B}{\textbf{Cloud-Hosted}}
+\color{#E85B5B}{\textbf{Dispositivos}}
 \space
 \color{#F07878}{\textbf{Android}}
 \space
-\color{#F59A9A}{\textbf{Devices}}
+\color{#F59A9A}{\textbf{Hospedados}}
+\space
+\color{#F07878}{\textbf{na Nuvem}}
 }
 $$
-
-#### <p align="center">
 
 $$
 \Large{
 \color{#777777}{\textbf{Análise}}
 \space
-\color{#858585}{\textbf{de}}
+\color{#868686}{\textbf{Estratégica}}
 \space
-\color{#949494}{\textbf{Isolamento}}
+\color{#969696}{\textbf{e Financeira}}
 \space
-\color{#A3A3A3}{\textbf{de}}
+\color{#A5A5A5}{\textbf{do Isolamento}}
 \space
-\color{#B2B2B2}{\textbf{Ambientes}}
+\color{#B4B4B4}{\textbf{de Ambientes}}
 \space
-\color{#C0C0C0}{\textbf{Virtuais}}
+\color{#A87878}{\textbf{Virtuais}}
 \space
-\color{#D0D0D0}{\textbf{e}}
+\color{#B87474}{\textbf{no Marketing}}
 \space
-\color{#DDDDDD}{\textbf{Economia}}
+\color{#C87878}{\textbf{Digital}}
 \space
-\color{#E8E8E8}{\textbf{de Nuvem}}
+\color{#D88787}{\textbf{e no Growth}}
 }
 $$
 
-# <p align="center">
+</p>
 
--->
 
 
 
