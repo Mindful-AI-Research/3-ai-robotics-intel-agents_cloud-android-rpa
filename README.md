@@ -16,6 +16,7 @@
 <br><br><br>
 
 
+
 <p align="center">
 
 $$
@@ -28,9 +29,21 @@ $$
 \space
 \color{#D12B2B}{\textbf{of}}
 \space
-\color{#E04444}{\textbf{Digital}}
+\color{#E04444}{\textbf{Growth}}
 \space
 \color{#F07878}{\textbf{Marketing:}}
+}
+$$
+
+$$
+\Large{
+\color{#8B0000}{\textbf{Phone}}
+\space
+\color{#A10D0D}{\textbf{Farms}}
+\space
+\color{#B91C1C}{\textbf{and}}
+\space
+\color{#D12B2B}{\textbf{RPA}}
 }
 $$
 
@@ -42,18 +55,15 @@ $$
 \space
 \color{#B91C1C}{\textbf{Automation}}
 \space
-\color{#D12B2B}{\textbf{(RPA)}}
+\color{#D12B2B}{\textbf{on}}
 \space
-\color{#E04444}{\textbf{on}}
+\color{#E04444}{\textbf{Cloud-Hosted}}
 \space
-\color{#E85B5B}{\textbf{Cloud-Hosted}}
+\color{#E85B5B}{\textbf{Android}}
 \space
-\color{#F07878}{\textbf{Android}}
-\space
-\color{#F59A9A}{\textbf{Devices}}
+\color{#F07878}{\textbf{Devices}}
 }
 $$
-
 
 $$
 \Large{
@@ -74,6 +84,9 @@ $$
 \color{#C87878}{\textbf{and Growth}}
 }
 $$
+
+</p>
+
 
 
 
@@ -147,7 +160,7 @@ $$
 
 
 
-<br><br><br>
+<br><br>
 
 <p align="center"> <img width="880" height="6" alt="divider-red" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
 
@@ -168,7 +181,7 @@ $$
 
 ### <p align="center">⚡️</p>
 
-<br><br><br>
+<br><br>
 
 <p align="center"> <img width="880" height="6" alt="divider-red" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
 
