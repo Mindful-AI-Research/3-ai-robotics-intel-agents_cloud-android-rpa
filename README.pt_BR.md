@@ -147,58 +147,58 @@ https://github.com/user-attachments/assets/9585f4d3-34a1-478e-9620-3eb2af542c48
 <br><br>
 <!-- =========  END PUC HEADER GIF ========= -->
 
-<!-- ======================================= Start Institucional INFOR =========================================== -->
-[**Institution:**]() Pontifical Catholic University of São Paulo (PUC-SP)  <br>
-[**School:**]() FACEI — Computer Science Department  <br>
-[**Course:**]() BSc in Human-Centered AI & Data Science •  6th Semester • 2026 <br>
-[**Subject:**]()  Artificial Intelligence, Robotics & Intelligent Agents ⤳ Research & Consulting   <br>
-[**Extensionist Projects: 3**]() Robotic Process Automation (RPA) on Cloud-Hosted Android Devicest <br>
-**Prof. Dr.:** ✨ [Sandra Muniz Bozolan](https://www.linkedin.com/in/sandrabozolan/) <br>
-**Author:**  [Fabiana ⚡️ Campanari](https://linktr.ee/fabianacampanari)  and [Lucas Moniz]()
+<!-- ======================================= Início das Informações Institucionais =========================================== -->
+[**Instituição:**]() Pontifícia Universidade Católica de São Paulo (PUC-SP)  <br>
+[**Faculdade:**]() FACEI — Departamento de Ciência da Computação  <br>
+[**Curso:**]() Bacharelado em Inteligência Artificial e Ciência de Dados Centrada no Ser Humano • 6º Semestre • 2026 <br>
+[**Disciplina:**]() Inteligência Artificial, Robótica e Agentes Inteligentes ⤳ Pesquisa e Consultoria <br>
+[**Projetos Extensionistas: 3**]() Automação Robótica de Processos (RPA) em Dispositivos Android Hospedados na Nuvem <br>
+**Prof.ª Dr.ª:** ✨ [Sandra Muniz Bozolan](https://www.linkedin.com/in/sandrabozolan/) <br>
+**Autores:** [Fabiana ⚡️ Campanari](https://linktr.ee/fabianacampanari) e [Lucas Moniz]()
 
 
 <br><br>
 
-<p align="center"> <img width="880" height="6" alt="divider-red" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
+<p align="center"> <img width="880" height="6" alt="divisor-vermelho" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
 
 
 <br><br><br>
-<!-- ======================================= SZEnd Institutional INFO ===========================================  -->
+<!-- ======================================= Fim das Informações Institucionais =========================================== -->
 
-<!-- ========= START!WARNING ========= -->
+<!-- ========= INÍCIO!AVISO ========= -->
 > [!WARNING]
 >
-> ⚠️ Projects may be publicly shared when permitted.  
-> The focus is on applied, hands-on learning with real datasets in AI governance and security contexts.  
-> All sensitive content remains protected in private repositories when required.
+> ⚠️ Os projetos podem ser compartilhados publicamente quando permitido.
+> O foco está na aprendizagem aplicada e prática, utilizando conjuntos de dados reais em contextos de governança e segurança de IA.
+> Todo conteúdo sensível permanece protegido em repositórios privados, quando necessário.
 >
 
 <br><br><br><br>
 
-<p align="center"> <img width="880" height="6" alt="divider-red" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
+<p align="center"> <img width="880" height="6" alt="divisor-vermelho" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
 
 <br><br>
-<!-- ========= END!WARNING ========= -->
+<!-- ========= FIM!AVISO ========= -->
 
 
-<!-- ========= START MAIN REPO / Projects REFERENCES ========= -->
+<!-- ========= INÍCIO REPOSITÓRIO PRINCIPAL / REFERÊNCIAS AOS PROJETOS ========= -->
 > [!TIP]
 >
-> This repository is part of the main ecosystem:
+> Este repositório faz parte do ecossistema principal:
 >
-> ## 🦾🤖🪽 Artificial Intelligence ✦ Robotics & Intelligent Agents  ✦ Hub   
+> ## 🦾🤖🪽 Inteligência Artificial ✦ Robótica e Agentes Inteligentes ✦ Hub
 >
-> Explore the complete collection of projects, notebooks, research materials, analyses and interactive applications available in the central repository:
+> Explore a coleção completa de projetos, notebooks, materiais de pesquisa, análises e aplicações interativas disponíveis no repositório central:
 >
-> 🔗 **[Artificial Intelligence ✦ Robotics & Intelligent Agents ✦ Hub](https://github.com/Mindful-AI-Research/1-ai-robotics-intelligent-agents-consulting-hub)**
+> 🔗 **[Inteligência Artificial ✦ Robótica e Agentes Inteligentes ✦ Hub](https://github.com/Mindful-AI-Research/1-ai-robotics-intelligent-agents-consulting-hub)**
 >
 > #
 >
-> ###  Related Project in this Series:
+> ### Projeto relacionado nesta série:
 >
-> 🔗 **[Project 2 - Projects: 2**]()  ⤳ [HabitSync: AI Recommendation Agent](https://github.com/Mindful-AI-Research/2-ai-robotics-intel-agents_project-habitsync)**
+> 🔗 **[Projeto 2 - Projetos: 2](https://github.com/Mindful-AI-Research/2-ai-robotics-intel-agents_project-habitsync) ⤳ [HabitSync: Agente de Recomendação com IA](https://github.com/Mindful-AI-Research/2-ai-robotics-intel-agents_project-habitsync)**
 >
-> A deep learning system for handwritten character recognition using PyTorch and Streamlit.
+> Um sistema de aprendizado profundo para reconhecimento de caracteres manuscritos, desenvolvido com PyTorch e Streamlit.
 
 
 <br><br>
@@ -206,5 +206,4 @@ https://github.com/user-attachments/assets/9585f4d3-34a1-478e-9620-3eb2af542c48
 <p align="center"> <img width="880" height="6" alt="divider-red" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
 
 <br><br>
-
 <!-- ========= END MAIN REPO / Projects REFERENCES ========= -->
