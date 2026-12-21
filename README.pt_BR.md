@@ -207,3 +207,51 @@ https://github.com/user-attachments/assets/9585f4d3-34a1-478e-9620-3eb2af542c48
 
 <br><br>
 <!-- ========= END MAIN REPO / Projects REFERENCES ========= -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<br><br>
+<br><br>
+
+
+## 💌 [Let the data flow... Ping Me !](mailto:fabicampanari@proton.me)
+
+<br>
+
+
+#### <p align="center">  🛸๋ My Contacts [Hub](https://linktr.ee/fabianacampanari)
+
+
+<br>
+
+### <p align="center"> <img src="https://github.com/user-attachments/assets/44bd77f8-5e85-4584-8069-c789ade3b1bc" />
+
+
+<br><br>
+
+<p align="center">  ────────────── ⊹🔭๋ ──────────────
+
+
+<br>
+
+<p align="center"> ➣➢➤ <a href="#top">Back to Top </a>
+  
+
+  
+#
+ 
+##### <p align="center">Copyright 2027 Mindful-AI-Assistants. Code released under the  [MIT license.](https://github.com/Mindful-AI-Research/3-ai-robotics-intel-agents_cloud-android-rpa/blob/b1dfe88e9cb356c3dda7cba76ba9d8f0fb525c4f/LICENSE.md)
