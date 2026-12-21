@@ -90,6 +90,77 @@ $$
 
 </p>
 
+
+<p align="center">
+
+$$
+\Huge{
+\color{#8B0000}{\textbf{The}}
+\space
+\color{#A10D0D}{\textbf{Hidden}}
+\space
+\color{#B91C1C}{\textbf{Game}}
+\space
+\color{#D12B2B}{\textbf{of}}
+\space
+\color{#E04444}{\textbf{Growth}}
+\space
+\color{#F07878}{\textbf{Marketing:}}
+}
+$$
+
+$$
+\Large{
+\color{#8B0000}{\textbf{Phone}}
+\space
+\color{#A10D0D}{\textbf{Farms}}
+\space
+\color{#B91C1C}{\textbf{and}}
+\space
+\color{#D12B2B}{\textbf{RPA}}
+}
+$$
+
+$$
+\Large{
+\color{#8B0000}{\textbf{Robotic}}
+\space
+\color{#A10D0D}{\textbf{Process}}
+\space
+\color{#B91C1C}{\textbf{Automation}}
+\space
+\color{#D12B2B}{\textbf{on}}
+\space
+\color{#E04444}{\textbf{Cloud-Hosted}}
+\space
+\color{#E85B5B}{\textbf{Android}}
+\space
+\color{#F07878}{\textbf{Devices}}
+}
+$$
+
+$$
+\Large{
+\color{#777777}{\textbf{Strategic}}
+\space
+\color{#868686}{\textbf{and Financial}}
+\space
+\color{#969696}{\textbf{Analysis}}
+\space
+\color{#A5A5A5}{\textbf{of Virtual}}
+\space
+\color{#B4B4B4}{\textbf{Environment}}
+\space
+\color{#A87878}{\textbf{Isolation in}}
+\space
+\color{#B87474}{\textbf{Digital Marketing}}
+\space
+\color{#C87878}{\textbf{and Growth}}
+}
+$$
+
+</p>
+
 <!--START  🇧🇷Portuguese LANGUAGE BUTTON  -->
 \[**[🇧🇷 Português](README.pt_BR.md)**\] \[[🇬🇧 English](README.md)\]
 <!--END 🇧🇷 Portuguese LANGUAGE BUTTON  -->
