@@ -589,6 +589,214 @@ flowchart TD
 
 
 
+## 8. Cybersecurity, Threat Intelligence & OSINT Attribution
+
+
+Auditing automated platforms and verifying external endpoints requires robust OSINT and cybersecurity toolsets:
+
+```mermaid
+flowchart LR
+    A["1. Code Signatures: PublicWWW"] --> B["2. Exposure Check: urlscan / Shodan"]
+    B --> C["3. Network and ASN: IPinfo / Talos"]
+
+    linkStyle default stroke:red;
+```
+
+| Domain | Platform | Operational Purpose |
+|---|---|---|
+| **Exposed Asset Mapping** | [**Shodan**](https://www.shodan.io) / [**LeakIX**](https://leakix.net) | Scanning internet-facing management interfaces, open ADB ports (5555), and misconfigured databases. |
+| **Sandbox URL Inspection** | [**urlscan.io**](https://urlscan.io) | Headless inspection of unknown endpoints, certificate lineages, DOM redirects, and outbound calls. |
+| **Threat Telemetry & IP** | [**IPinfo**](https://ipinfo.io) / [**Cisco Talos**](https://talosintelligence.com) | Geolocation validation, ISP/ASN taxonomy, detection of datacenter IP blocks, and Tor exit node checks. |
+| **Scanner Classification** | [**GreyNoise**](https://greynoise.io) / [**Criminal IP**](https://www.criminalip.io) | Separating benign security crawlers from targeted probes; generating 0-100 threat scores for target IPs. |
+| **Source Code Fingerprinting** | [**PublicWWW**](https://publicwww.com) | Correlating tracking tags, analytics IDs, and code fragments across distributed landing pages. |
+| **Identity & Domain Graph** | [**OSINT Framework**](https://osintframework.com) / [**Epios**](https://epios.com) | Passive domain/email reverse lookup to map enterprise footprints without active scanning alerts. |
+| **Visual Geolocation** | [**GeoSpy AI**](https://geospy.ai) | Neural architectural analysis of physical setup imagery to identify geographic origin without EXIF tags. |
+
+---
+
+### Private Browsing Kit - Containerized Multi-Account Sessions
+
+1. Dedicated research account.
+2. Dedicated Firefox browser or profile.
+3. Privacy-oriented Firefox `user.js`, subject to configuration review.
+4. Privacy Badger extension.
+5. Firefox Multi-Account Containers extension.
+6. VPN: Mullvad or Proton, as candidates.
+7. Virtual computer, with networking and shared resources configured separately.
+
+```mermaid
+flowchart TD
+    A["Dedicated research account"] --> B["Dedicated Firefox"]
+    V["Virtual computer: optional execution environment"] -.-> B
+    B --> C["Reviewed privacy-oriented user.js"]
+    B --> D["Privacy Badger"]
+    B --> E["Firefox Multi-Account Containers"]
+    E --> F["Container A: separate site data"]
+    E --> G["Container B: separate site data"]
+    B -.-> H["VPN: Mullvad or Proton"]
+    H --> I["VPN egress address for tunneled traffic"]
+
+    linkStyle default stroke:red;
+```
+
+Containers separate site data, not IP addresses. A dedicated IP per container is not assumed. Verify network routing for the host, guest, and remote Android separately. No superiority over Tor Browser or Tails is claimed.
+
+---
+
+## 9. Legal Governance, Ethics & LGPD Compliance
+
+### Brazilian General Data Protection Law (LGPD - Law 13,709/2018)
+- **Academic Research Exemption (Art. 4, II, "b"):** The law explicitly exempts data processing conducted solely for academic purposes. However, it commands strict adherence to core security and prevention obligations (Articles 7 and 11).
+- **Synthetic Data Mandate:** All automated workflows exclusively process artificially generated names, identification numbers, and mock data. No real human personal data is ingested or stored.
+- **Cross-Border Transfers:** Cloud phone data centers located in foreign jurisdictions require documented adherence to safe transfer mechanisms (Resolution ANPD CD nº 19/2024).
+
+### Criminal Code (Decreto-Lei 2,848/1940)
+- **Device Intrusion (Art. 154-A):** Automation is restricted exclusively to authorized accounts within researcher-owned profiles. Unauthorized access to external computational devices is prohibited.
+- **Digital Fraud & Metric Falsification (Art. 171):** The project explicitly rejects generating artificial streaming traffic, advertising clicks, or fraudulent engagement designed to extract illicit financial gains.
+
+---
+
+## 10. Reproducibility & Environment Setup
+
+Environment setup will be documented once the actual repository URL, dependency manifest, scripts, and configuration files have been confirmed. The previously supplied installation example is not presented as an executable procedure because those artifacts have not been verified.
+
+Minimum reproducibility record:
+- Provider, product, plan, region, Android version, and test date.
+- Workflow version and its input parameters.
+- Test-application version, initial screen, and fictional input data.
+- Permissions requested and granted.
+- Expected terminal state, timeout, maximum attempts, and stop conditions.
+- Sanitized execution records, billed duration, and cost source.
+
+
+---
+
+## 11. Evaluation Criteria & Future Milestones
+
+Before transitioning from a conceptual proposal to validated research findings, the following empirical benchmarks must be recorded:
+
+- [ ] **Execution Repeatability Index:** \({\color{#D12B2B} \ge 95\%}\) successful runs across 50 consecutive cycles.
+- [ ] **State Transition Latency:** Mean and standard deviation of UI transition times across varying cloud proxy regions.
+- [ ] **Challenge Trigger Rate:** Frequency of CAPTCHA challenges encountered under diverse IP classifications (datacenter vs. residential proxy).
+- [ ] **Financial Deviation Ratio:** Measured variance between published per-minute platform pricing and effective invoice deductions.
+- [ ] **Multi-Instance Concurrency Threshold:** Maximum active instances sustained before input synchronization degradation occurs.
+
+---
+
+
+### Technical extension: workflow configuration and validation
+
+The following specifications extend the original methodology. They are proposed implementation and measurement criteria, not claims that the candidate platform supports a particular feature.
+
+#### Task contract and state transitions
+
+Define each step using the same schema:
+
+| Field | Technical meaning |
+|---|---|
+| Step identifier | Stable identifier used to correlate workflow and logs |
+| Precondition | Observable state required before the action |
+| Action | Generic operation, mapped to a documented platform capability |
+| Completion condition | Observable evidence that the action finished |
+| Timeout | Maximum elapsed time before recording failure |
+| Retry policy | Maximum attempts, wait interval, and eligibility for retry |
+| Failure response | Stop, recover, or request operator intervention |
+
+A step should advance only after its completion condition is satisfied. Treat fixed delays, element-based waits, image matching, and OCR as candidate strategies; confirm availability before assigning vendor-specific node names. Record matching thresholds and reference-image versions if a visual method is adopted.
+
+#### Recovery and duplicate prevention
+
+Classify failures separately: initial-state mismatch, missing target, timeout, network interruption, unexpected screen, application failure, or operator stop. Before retrying an action, determine whether it may already have completed. Do not repeat a non-idempotent action merely because its response was delayed. Record an ambiguous result as unresolved instead of counting it as success.
+
+A CAPTCHA or access challenge is a stop/review condition, not a target for bypass automation.
+
+#### Execution record template
+
+The following is a proposed logging schema, not a provider API or an existing configuration file:
+
+```json
+{
+  "run_id": "test-run-001",
+  "workflow_version": "pending",
+  "instance_id": "test-instance-1",
+  "step_id": "step-01",
+  "started_at": null,
+  "finished_at": null,
+  "attempt": 1,
+  "expected_state": "test-screen-ready",
+  "observed_state": null,
+  "status": "not-run",
+  "error_category": null,
+  "evidence_reference": null
+}
+```
+
+Keep credentials outside the workflow export and logs. Screenshots, if supported and authorized, should use fictional data and exclude secrets. Record the timezone for timestamps and use a consistent elapsed-time measurement method.
+
+#### Metrics and interpretation
+
+- Completion rate: successful completed runs divided by all initiated runs. Record failures, stops, and unresolved runs separately; state exclusions explicitly.
+- Duration: report the unit, sample size, central tendency, and dispersion. Keep successful-run duration separate from time spent in failed runs and retries.
+- Recovery rate: recovered eligible failures divided by all failures eligible for the stated recovery policy.
+- Cost per successful run: total attributable test cost divided by successful runs; it is undefined when there are no successful runs.
+- Repeated execution: specify the initial-state reset procedure so that successive runs are comparable.
+
+The original target of at least 95% success over 50 runs is a proposed acceptance criterion, not an observed result. Since run counts are integers, it requires at least 48 successes out of 50; this observed proportion is not a statistical guarantee of the underlying success probability.
+
+For dependent steps, overall success can be expressed as the product of conditional success probabilities given all prior successes. The simpler independent-step product in Section 4 requires an independence assumption. Likewise, the retry formula assumes independent attempts with an unchanged failure probability; correlated outages or persistent interface errors violate that assumption.
+
+#### Dimensionally consistent cost worksheet
+
+For a defined observation period, a candidate cloud-cost model is:
+
+
+```math
+{\color{#D12B2B}
+C_{\mathrm{cloud}} = C_{\mathrm{fixed}} + \sum_{i=1}^{N} p_i m_i + C_{\mathrm{storage}} + C_{\mathrm{network}} + C_{\mathrm{operations}}
+}
+```
+
+Here, ${\color{#D12B2B} m_i}$ is billable time in minutes and ${\color{#D12B2B} p_i}$ is cost per minute in the same currency. Include only charges applicable to the selected plan and avoid double-counting bundled usage. Record billing granularity, minimum charges, reserved-instance fees, stopped-instance charges, exchange rate, taxes, and the dated price source. Do not assume closing a local window stops remote execution or billing; verify the provider's actual lifecycle and invoice behavior.
+
+
+This worksheet refines the unit conventions of Section 4; it does not assert any provider's tariff. For physical infrastructure, distinguish energy consumption in kWh from power in kW and apply the corresponding energy tariff.
+
+#### Second-instance experiment
+
+Validate the first instance before considering a second. If expansion is justified, use the same workflow version and fictional dataset structure, record per-instance start and end states, and compare failures, elapsed time, billed time, and resource constraints. Test RPA execution and operator-input synchronization separately; do not aggregate them as the same automation mode.
+
+#### Technical security section — reserved evidence fields
+
+| Layer | Information to record |
+|---|---|
+| Local workstation | OS/browser versions, extensions, permissions, and update state |
+| Local VM, if used | Guest OS, network mode, shared folders, clipboard, and recovery procedure |
+| Remote Android | Provider, OS version, permissions, persistence, retention, and deletion controls |
+| Network | Observed egress for the specific layer, DNS behavior, and authorized verification method |
+| Workflow artifacts | Origin, version, dependency inventory, integrity information, and review status |
+
+Firefox Multi-Account Containers is not equivalent to a VM or a separate network connection. A local VPN must not be assumed to change the remote Android device's egress. Review any supplied `user.js` and extension permissions before adopting them. Keep technical findings separate from hypotheses: a domain, hash, or connection alone does not establish keylogging, screen capture, or exfiltration.
+
+Evidence, dates, reviewers, and limitations: **pending**. No equipment-specific finding is asserted here.
+
+#### Replaceable media slot
+
+- PT-BR author video: final file or URL pending.
+- English author video: produce after PT-BR review.
+- Temporary reference already listed: S1-V01; verify availability and content before embedding.
+- Label external references as third-party material, not execution evidence from the authors.
+- Keep the conceptual-demonstration notice on relevant author-video screens: “Demonstração conceitual — não representa execução real dos autores.”
+
+
+## 12. References & Academic Citations
+
+1. **ANPD (Brasil).** Resolução CD/ANPD nº 19, de 23 de agosto de 2024. Regulamento de Transferência Internacional de Dados Pessoais.
+2. **BRASIL.** Decreto-Lei nº 2.848, de 7 de dezembro de 1940. Código Penal (Artigos 154-A e 171).
+3. **BRASIL.** Lei nº 12.965, de 23 de abril de 2014. Marco Civil da Internet.
+4. **BRASIL.** Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais (LGPD).
+5. **VAN DER AALST, W. M. P.; BICHET, M.; GUENTHER, C. W.** Robotic Process Automation: Concepts, Technologies, and Challenges. *IEEE Transactions on Automation Science and Engineering*, 2018.
+
+<br><br>
 
 
 
