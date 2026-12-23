@@ -564,6 +564,7 @@ flowchart TD
 
 <br><br>
 
+
 # 7. [Cloud Phone Multi-Platform Benchmark Matrix]()
 
 <br>
@@ -594,6 +595,9 @@ flowchart TD
 
 Auditing automated platforms and verifying external endpoints requires robust OSINT and cybersecurity toolsets:
 
+<br>
+
+
 ```mermaid
 flowchart LR
     A["1. Code Signatures: PublicWWW"] --> B["2. Exposure Check: urlscan / Shodan"]
@@ -601,6 +605,9 @@ flowchart LR
 
     linkStyle default stroke:red;
 ```
+
+<br>
+
 
 | Domain | Platform | Operational Purpose |
 |---|---|---|
@@ -612,9 +619,9 @@ flowchart LR
 | **Identity & Domain Graph** | [**OSINT Framework**](https://osintframework.com) / [**Epios**](https://epios.com) | Passive domain/email reverse lookup to map enterprise footprints without active scanning alerts. |
 | **Visual Geolocation** | [**GeoSpy AI**](https://geospy.ai) | Neural architectural analysis of physical setup imagery to identify geographic origin without EXIF tags. |
 
----
+<br><br>
 
-### Private Browsing Kit - Containerized Multi-Account Sessions
+## Private Browsing Kit - Containerized Multi-Account Sessions
 
 1. Dedicated research account.
 2. Dedicated Firefox browser or profile.
@@ -623,6 +630,8 @@ flowchart LR
 5. Firefox Multi-Account Containers extension.
 6. VPN: Mullvad or Proton, as candidates.
 7. Virtual computer, with networking and shared resources configured separately.
+
+<br>
 
 ```mermaid
 flowchart TD
@@ -639,9 +648,18 @@ flowchart TD
     linkStyle default stroke:red;
 ```
 
+<br>
+
 Containers separate site data, not IP addresses. A dedicated IP per container is not assumed. Verify network routing for the host, guest, and remote Android separately. No superiority over Tor Browser or Tails is claimed.
 
----
+
+<br><br>
+
+<p align="center"> <img width="880" height="6" alt="divider-red" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
+
+<br><br>
+
+
 
 ## 9. Legal Governance, Ethics & LGPD Compliance
 
@@ -654,7 +672,13 @@ Containers separate site data, not IP addresses. A dedicated IP per container is
 - **Device Intrusion (Art. 154-A):** Automation is restricted exclusively to authorized accounts within researcher-owned profiles. Unauthorized access to external computational devices is prohibited.
 - **Digital Fraud & Metric Falsification (Art. 171):** The project explicitly rejects generating artificial streaming traffic, advertising clicks, or fraudulent engagement designed to extract illicit financial gains.
 
----
+
+<br><br><br><br>
+
+<p align="center"> <img width="880" height="6" alt="divider-red" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
+
+<br><br>
+
 
 ## 10. Reproducibility & Environment Setup
 
@@ -669,7 +693,13 @@ Minimum reproducibility record:
 - Sanitized execution records, billed duration, and cost source.
 
 
----
+<br><br>
+
+<p align="center"> <img width="880" height="6" alt="divider-red" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
+
+<br><br>
+
+
 
 ## 11. Evaluation Criteria & Future Milestones
 
@@ -681,8 +711,8 @@ Before transitioning from a conceptual proposal to validated research findings, 
 - [ ] **Financial Deviation Ratio:** Measured variance between published per-minute platform pricing and effective invoice deductions.
 - [ ] **Multi-Instance Concurrency Threshold:** Maximum active instances sustained before input synchronization degradation occurs.
 
----
 
+<br><br>
 
 ### Technical extension: workflow configuration and validation
 
@@ -704,7 +734,10 @@ Define each step using the same schema:
 
 A step should advance only after its completion condition is satisfied. Treat fixed delays, element-based waits, image matching, and OCR as candidate strategies; confirm availability before assigning vendor-specific node names. Record matching thresholds and reference-image versions if a visual method is adopted.
 
-#### Recovery and duplicate prevention
+<br><br>
+
+
+## Recovery and duplicate prevention
 
 Classify failures separately: initial-state mismatch, missing target, timeout, network interruption, unexpected screen, application failure, or operator stop. Before retrying an action, determine whether it may already have completed. Do not repeat a non-idempotent action merely because its response was delayed. Record an ambiguous result as unresolved instead of counting it as success.
 
@@ -733,7 +766,10 @@ The following is a proposed logging schema, not a provider API or an existing co
 
 Keep credentials outside the workflow export and logs. Screenshots, if supported and authorized, should use fictional data and exclude secrets. Record the timezone for timestamps and use a consistent elapsed-time measurement method.
 
-#### Metrics and interpretation
+
+<br><br>
+
+## Metrics and interpretation
 
 - Completion rate: successful completed runs divided by all initiated runs. Record failures, stops, and unresolved runs separately; state exclusions explicitly.
 - Duration: report the unit, sample size, central tendency, and dispersion. Keep successful-run duration separate from time spent in failed runs and retries.
@@ -750,22 +786,35 @@ For dependent steps, overall success can be expressed as the product of conditio
 For a defined observation period, a candidate cloud-cost model is:
 
 
+<br><br>
+
 ```math
 {\color{#D12B2B}
 C_{\mathrm{cloud}} = C_{\mathrm{fixed}} + \sum_{i=1}^{N} p_i m_i + C_{\mathrm{storage}} + C_{\mathrm{network}} + C_{\mathrm{operations}}
 }
 ```
 
+<br><br>
+
 Here, ${\color{#D12B2B} m_i}$ is billable time in minutes and ${\color{#D12B2B} p_i}$ is cost per minute in the same currency. Include only charges applicable to the selected plan and avoid double-counting bundled usage. Record billing granularity, minimum charges, reserved-instance fees, stopped-instance charges, exchange rate, taxes, and the dated price source. Do not assume closing a local window stops remote execution or billing; verify the provider's actual lifecycle and invoice behavior.
+
+<br><br>
 
 
 This worksheet refines the unit conventions of Section 4; it does not assert any provider's tariff. For physical infrastructure, distinguish energy consumption in kWh from power in kW and apply the corresponding energy tariff.
 
-#### Second-instance experiment
+
+<br><br>
+
+## Second-instance experiment
 
 Validate the first instance before considering a second. If expansion is justified, use the same workflow version and fictional dataset structure, record per-instance start and end states, and compare failures, elapsed time, billed time, and resource constraints. Test RPA execution and operator-input synchronization separately; do not aggregate them as the same automation mode.
 
-#### Technical security section — reserved evidence fields
+<br><br>
+
+## Technical security section — reserved evidence fields
+
+
 
 | Layer | Information to record |
 |---|---|
@@ -779,13 +828,23 @@ Firefox Multi-Account Containers is not equivalent to a VM or a separate network
 
 Evidence, dates, reviewers, and limitations: **pending**. No equipment-specific finding is asserted here.
 
-#### Replaceable media slot
+
+<br><br>
+
+## Replaceable media slot
 
 - PT-BR author video: final file or URL pending.
 - English author video: produce after PT-BR review.
 - Temporary reference already listed: S1-V01; verify availability and content before embedding.
 - Label external references as third-party material, not execution evidence from the authors.
 - Keep the conceptual-demonstration notice on relevant author-video screens: “Demonstração conceitual — não representa execução real dos autores.”
+
+
+<br><br>
+
+<p align="center"> <img width="880" height="6" alt="divider-red" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
+
+<br><br>
 
 
 ## 12. References & Academic Citations
@@ -796,37 +855,28 @@ Evidence, dates, reviewers, and limitations: **pending**. No equipment-specific 
 4. **BRASIL.** Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais (LGPD).
 5. **VAN DER AALST, W. M. P.; BICHET, M.; GUENTHER, C. W.** Robotic Process Automation: Concepts, Technologies, and Challenges. *IEEE Transactions on Automation Science and Engineering*, 2018.
 
+
+<br><br>
+
+
+## Acknowledgements - indicated technical material
+
+- [Black Ghost](https://www.youtube.com/@blackghost.ai01) 
+- [Deep Hat](https://huggingface.co/buckets/FabianaCampanari/DeepHat-V1-7B-bucket)
+- [Aulao com Bruno Fraga](https://www.youtube.com/@aulaobrunofraga)
+- MoreLogin YouTube channel: official URL pending confirmation. The supplied URL is Bruno Fraga's channel.
+
+
 <br><br>
 
 
+## Platform links
+
+- [MoreLogin](https://www.morelogin.com/)
+- [PhoneGrid](https://www.phonegrid.com/en/register?from=NGB10)
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<br><br>
 <br><br>
 
 
