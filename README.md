@@ -169,11 +169,11 @@ $$
 
 
 <!-- ========= START TEASER ========= -->
-###### <p align="center">   🦾 **Robots that reason ?** Done.</p>
+###### <p align="center">   🦾 **Robots that reason ?** Done !</p>
 
-###### <p align="center">  **Robots that collaborate ?** Working on it.*</p>
+###### <p align="center">  **Robots that collaborate ?** *Working on it.*</p>
 
-###### <p align="center">   **Humans that make  ?**  *That's the real AGI challenge...* 
+###### <p align="center">   **Humans that make ?**  *That's the real AGI challenge...* 
 
 ###### <p align="center">    ❤️‍🔥 ***May The Force Be With Us !*** 
 
